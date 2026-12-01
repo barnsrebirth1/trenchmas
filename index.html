@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trenchmas ($TRENCHMAS) · It's Trenchmas season, baby</title>
+<meta name="description" content="Christmas for the ones who never log off. No break, no days off. We're coming for it all. It's Trenchmas season, baby.">
+<meta property="og:title" content="Trenchmas ($TRENCHMAS)">
+<meta property="og:description" content="Christmas for the ones who never log off. It's Trenchmas season, baby.">
+<meta property="og:image" content="assets/postcard.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+@font-face { font-family: "Fraunces"; src: url(assets/fonts/fraunces.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url(assets/fonts/fraunces-italic.woff2) format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Inter"; src: url(assets/fonts/inter-var.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url(assets/fonts/dmmono.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+:root {
+  --night: #0f1512; --night2: #16201b; --card: #1b2621; --line: rgba(244, 236, 220, .12);
+  --cream: #f4ecdc; --muted: rgba(244, 236, 220, .62); --red: #c8312f; --red2: #e2483f; --green: #2f6b4f; --green2: #3f8a66; --navy: #1f3550; --gold: #e9b54a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--night); color: var(--cream); font-family: Inter, system-ui, sans-serif; line-height: 1.55; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+#snow { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
+.airmail { height: 12px; background: repeating-linear-gradient(-45deg, var(--red) 0 22px, var(--cream) 22px 30px, var(--navy) 30px 52px, var(--cream) 52px 60px); }
+.wrap { width: min(1120px, 100% - 40px); margin: 0 auto; position: relative; z-index: 2; }
+nav { position: sticky; top: 0; z-index: 20; background: rgba(15, 21, 18, .82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; align-items: center; gap: 18px; height: 68px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 800 21px Fraunces; letter-spacing: -.01em; }
+.brand img { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--cream); object-fit: cover; }
+.links { margin-left: auto; display: flex; gap: 22px; font: 400 13px "DM Mono"; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.links a { text-decoration: none; } .links a:hover { color: var(--cream); }
+.ca-pill { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--night2); border-radius: 999px; padding: 8px 14px; font: 400 13px "DM Mono"; cursor: pointer; color: var(--cream); max-width: 230px; }
+.ca-pill b { color: var(--gold); font-weight: 400; }
+.ca-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.xbtn { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--cream); color: var(--night); flex: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 26px; border-radius: 14px; font: 700 16px Inter; text-decoration: none; border: 0; cursor: pointer; transition: transform .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn.red { background: var(--red); color: #fff; box-shadow: 0 10px 30px rgba(200, 49, 47, .35); }
+.btn.ghost { background: transparent; color: var(--cream); border: 1px solid rgba(244, 236, 220, .3); }
+/* hero */
+.hero { padding: 84px 0 70px; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; }
+.kicker { font: 400 13px "DM Mono"; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 10px; }
+.kicker i { width: 9px; height: 9px; border-radius: 50%; background: var(--red2); box-shadow: 0 0 12px var(--red2); animation: blink 1.4s infinite; }
+@keyframes blink { 50% { opacity: .3; } }
+h1 { margin: 18px 0 0; font: 800 clamp(52px, 8.2vw, 108px)/.94 Fraunces; letter-spacing: -.035em; }
+h1 em { font-style: italic; font-weight: 600; color: var(--red2); }
+.lead { margin: 26px 0 0; font-size: 20px; color: var(--muted); max-width: 30ch; }
+.lead b { color: var(--cream); }
+.cta { display: flex; gap: 12px; margin-top: 34px; flex-wrap: wrap; }
+.stamp { position: relative; justify-self: center; width: min(430px, 100%); padding: 20px; transform: rotate(3deg); background: radial-gradient(circle, var(--night) 7px, transparent 7.5px) -10px -10px / 20px 20px, var(--cream); box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.stamp img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.stamp .val { position: absolute; left: 30px; bottom: 30px; background: var(--red); color: #fff; font: 800 18px Fraunces; padding: 6px 12px; }
+.postmark { position: absolute; right: -34px; top: -30px; width: 150px; height: 150px; border-radius: 50%; border: 3px solid rgba(233, 181, 74, .8); display: grid; place-items: center; text-align: center; font: 400 11px/1.3 "DM Mono"; letter-spacing: .16em; color: var(--gold); transform: rotate(-14deg); z-index: 3; background: rgba(15, 21, 18, .55); backdrop-filter: blur(2px); }
+.postmark b { display: block; font: 800 19px/1.1 Fraunces; margin: 4px 0; letter-spacing: 0; color: var(--cream); }
+/* marquee */
+.marquee { border-block: 1px solid var(--line); background: var(--red); color: #fff; overflow: hidden; position: relative; z-index: 2; }
+.track { display: flex; width: max-content; animation: run 28s linear infinite; }
+.track span { font: 800 26px Fraunces; padding: 16px 0; white-space: nowrap; letter-spacing: .01em; }
+.track span::after { content: "✦"; margin: 0 26px; color: var(--gold); }
+@keyframes run { to { transform: translateX(-50%); } }
+section { padding: 110px 0; position: relative; z-index: 2; }
+.label { font: 400 13px "DM Mono"; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.label b { color: var(--gold); font-weight: 400; }
+h2 { margin: 14px 0 0; font: 800 clamp(40px, 5.6vw, 72px)/1 Fraunces; letter-spacing: -.03em; }
+h2 em { font-style: italic; font-weight: 600; color: var(--red2); }
+/* lore */
+.lore { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
+.lore p { margin: 0 0 22px; font-size: 21px; color: var(--muted); }
+.lore p:first-child { color: var(--cream); font-size: 25px; font-family: Fraunces; font-weight: 500; line-height: 1.4; }
+.lore p.big { font: 800 34px/1.15 Fraunces; color: var(--cream); margin-top: 34px; }
+.lore p.big em { color: var(--red2); }
+.nos { display: grid; gap: 10px; margin-top: 30px; }
+.nos div { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--night2); font: 700 18px Inter; }
+.nos div::before { content: "✕"; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: rgba(200, 49, 47, .18); color: var(--red2); font-size: 14px; flex: none; }
+/* postcard */
+.mail { background: var(--night2); border-block: 1px solid var(--line); }
+.mail .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; }
+.mail p { font-size: 20px; color: var(--muted); max-width: 34ch; }
+.card-img { display: block; width: 100%; border-radius: 10px; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); transform: rotate(-2deg); }
+/* countdown */
+.count { text-align: center; }
+.days { display: flex; justify-content: center; gap: 14px; margin-top: 44px; flex-wrap: wrap; }
+.days div { min-width: 150px; padding: 26px 18px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
+.days b { display: block; font: 800 64px/1 Fraunces; }
+.days span { display: block; margin-top: 10px; font: 400 12px "DM Mono"; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.days .hot { background: var(--red); border-color: var(--red); }
+.days .hot span { color: rgba(255, 255, 255, .8); }
+.advent { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; max-width: 760px; margin: 40px auto 0; }
+.advent i { aspect-ratio: 1; border-radius: 8px; border: 1px solid var(--line); display: grid; place-items: center; font: 400 12px "DM Mono"; font-style: normal; color: var(--muted); }
+.advent i.done { background: var(--green); border-color: var(--green2); color: var(--cream); }
+.advent i.today { background: var(--red); border-color: var(--red2); color: #fff; box-shadow: 0 0 18px rgba(226, 72, 63, .6); }
+.advent i.xmas { border-color: var(--gold); color: var(--gold); }
+/* token */
+.token { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 44px; }
+.tk { padding: 24px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
+.tk span { font: 400 12px "DM Mono"; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.tk b { display: block; margin-top: 8px; font: 800 30px Fraunces; }
+.ca-box { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.ca-box code { flex: 1; min-width: 240px; font: 400 17px "DM Mono"; word-break: break-all; color: var(--cream); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+.step { padding: 24px; border-radius: 18px; border: 1px dashed rgba(244, 236, 220, .22); }
+.step b { font: 800 40px Fraunces; color: var(--red2); }
+.step h3 { margin: 6px 0 6px; font: 700 19px Inter; }
+.step p { margin: 0; color: var(--muted); }
+footer { padding: 60px 0 50px; border-top: 1px solid var(--line); position: relative; z-index: 2; }
+footer .wrap { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; color: var(--muted); font-size: 14px; }
+footer h4 { margin: 0 0 6px; font: 800 30px Fraunces; color: var(--cream); }
+#toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 30px); opacity: 0; transition: .25s; z-index: 50; background: var(--cream); color: var(--night); font: 700 15px Inter; padding: 12px 20px; border-radius: 12px; }
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+@media (max-width: 900px) {
+  .links { display: none; }
+  nav .wrap { height: 60px; gap: 10px; }
+  .ca-pill { margin-left: auto; max-width: 150px; padding: 7px 12px; font-size: 12px; }
+  .hero { padding: 46px 0 56px; }
+  .hero .wrap, .lore, .mail .wrap { grid-template-columns: 1fr; gap: 44px; }
+  .stamp { width: min(320px, 86%); }
+  .postmark { width: 112px; height: 112px; right: -18px; top: -24px; font-size: 10px; }
+  .postmark b { font-size: 17px; }
+  section { padding: 76px 0; }
+  .lead { font-size: 18px; }
+  .lore p { font-size: 18px; } .lore p:first-child { font-size: 21px; } .lore p.big { font-size: 28px; }
+  .token, .steps { grid-template-columns: 1fr; }
+  .days div { min-width: 0; flex: 1 1 40%; }
+  .days b { font-size: 50px; }
+  .advent { grid-template-columns: repeat(7, 1fr); }
+  .track span { font-size: 21px; padding: 13px 0; }
+  .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .track, .kicker i { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div class="airmail"></div>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="assets/icon-64.png" alt="">Trenchmas</a>
+  <div class="links"><a href="#lore">Lore</a><a href="#postcard">The card</a><a href="#count">Countdown</a><a href="#token">Token</a></div>
+  <button class="ca-pill" id="caPill"><b>CA</b><span id="caPillTxt">Coming soon</span></button>
+  <a class="xbtn" id="xBtn" href="https://x.com/trenchmas" target="_blank" rel="noopener" aria-label="X"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg></a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="kicker"><i></i>Day <span id="dayNum">1</span> of Trenchmas</div>
+    <h1>It's Trenchmas season, <em>baby.</em></h1>
+    <p class="lead">Christmas for the ones who <b>never log off</b>. No break, no days off. We're coming for it all.</p>
+    <div class="cta">
+      <a class="btn red" id="buyBtn" href="https://pump.fun" target="_blank" rel="noopener">Buy $TRENCHMAS</a>
+      <button class="btn ghost" id="copyBtn">Copy CA</button>
+    </div>
+  </div>
+  <div class="stamp-holder" style="position:relative;justify-self:center;width:min(430px,100%)">
+    <div class="postmark"><div>TRENCHES<b>LOCKED IN</b>DEC 2026</div></div>
+    <div class="stamp" style="width:100%"><img src="assets/icon.png" alt="A soldier in a Santa hat"><div class="val">$TRENCHMAS</div></div>
+  </div>
+</div></header>
+
+<div class="marquee"><div class="track" id="track"></div></div>
+
+<section id="lore"><div class="wrap lore">
+  <div>
+    <div class="label"><b>01</b> · The lore</div>
+    <h2>No break. No days <em>off.</em></h2>
+  </div>
+  <div>
+    <p>Every December, the trenches get a seasonal runner. Rizzmas ran, Wishmas ran, and now it's Trenchmas: Christmas for the ones who never log off.</p>
+    <p>No logging off for Christmas dinner, no logging off for the Christmas holidays. While everyone else is winding down, we're coming for everything. Locked in all month, chasing generational wealth.</p>
+    <p class="big">We're running this coin all month. It's Trenchmas season, <em>baby.</em> 🎄</p>
+  </div>
+</div></section>
+
+<section id="postcard" class="mail"><div class="wrap">
+  <div>
+    <div class="label"><b>02</b> · The card</div>
+    <h2>Even pump.fun sent the trenches a <em>card.</em></h2>
+    <p>"Happy Holidays trenchers!" Signed, sealed and posted from the North Pole. The trenches got the message: it's time to lock in.</p>
+  </div>
+  <img class="card-img" src="assets/postcard.jpg" alt="Christmas postcard: a soldier in a Santa hat, Happy Holidays trenchers, from pump.fun">
+</div></section>
+
+<section id="count" class="count"><div class="wrap">
+  <div class="label"><b>03</b> · The countdown</div>
+  <h2>Locked in till <em>Christmas.</em></h2>
+  <div class="days">
+    <div class="hot"><b id="cDays">0</b><span>Days</span></div>
+    <div><b id="cHrs">0</b><span>Hours</span></div>
+    <div><b id="cMin">0</b><span>Minutes</span></div>
+    <div><b id="cSec">0</b><span>Seconds</span></div>
+  </div>
+  <div class="advent" id="advent"></div>
+</div></section>
+
+<section id="token"><div class="wrap">
+  <div class="label"><b>04</b> · The token</div>
+  <h2>Get in the <em>trenches.</em></h2>
+  <div class="token">
+    <div class="tk"><span>Ticker</span><b>$TRENCHMAS</b></div>
+    <div class="tk"><span>Chain</span><b>Solana</b></div>
+    <div class="tk"><span>Launched on</span><b>pump.fun</b></div>
+    <div class="tk ca-box"><span>CA</span><code id="caFull">Coming soon</code><button class="btn ghost" id="copyBtn2" style="padding:12px 20px">Copy</button></div>
+  </div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Get a wallet</h3><p>Phantom or any Solana wallet, with some SOL in it.</p></div>
+    <div class="step"><b>2</b><h3>Copy the CA</h3><p>Tap the CA above. Always check you've got the right one.</p></div>
+    <div class="step"><b>3</b><h3>Lock in</h3><p>Buy on pump.fun, put the Santa hat on your PFP, and don't log off.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><h4>It's Trenchmas season, baby.</h4>Christmas for the ones who never log off.</div>
+  <div style="max-width:420px">$TRENCHMAS is a memecoin with no utility and no promise of returns. Not financial advice. Not affiliated with pump.fun. Only spend what you can afford to lose.</div>
+</div></footer>
+<div id="toast"></div>
+<script src="config.js"></script>
+<script>
+const C = window.TM_CONFIG || {}, $ = (i) => document.getElementById(i);
+// CA
+const CA = (C.CA || "").trim();
+if (CA) {
+  $("caPillTxt").textContent = CA.slice(0, 4) + "…" + CA.slice(-4); $("caFull").textContent = CA;
+  $("buyBtn").href = "https://pump.fun/coin/" + CA;
+}
+if (C.X_URL) $("xBtn").href = C.X_URL;
+function toast(t) { const e = $("toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("on"), 1800); }
+async function copyCA() {
+  if (!CA) return toast("CA drops soon. Stay locked in.");
+  try { await navigator.clipboard.writeText(CA); toast("CA copied. Lock in. 🎄"); }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($("caFull")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast("Selected. Copy it."); }
+}
+["caPill", "copyBtn", "copyBtn2"].forEach((i) => $(i).addEventListener("click", copyCA));
+// marquee
+const words = ["NO BREAK", "NO DAYS OFF", "NO LOGGING OFF", "LOCKED IN ALL MONTH", "GENERATIONAL WEALTH", "IT'S TRENCHMAS SEASON, BABY"];
+$("track").innerHTML = [...words, ...words, ...words, ...words].map((w) => `<span>${w}</span>`).join("");
+// day + countdown
+const now0 = new Date(), yr = now0.getMonth() === 11 ? now0.getFullYear() : now0.getFullYear();
+const XMAS = new Date(yr, 11, 25, 0, 0, 0);
+const dayOf = now0.getMonth() === 11 ? now0.getDate() : 1; $("dayNum").textContent = Math.min(dayOf, 31);
+$("advent").innerHTML = Array.from({ length: 24 }, (_, i) => { const d = i + 1; const cls = now0.getMonth() === 11 && d < dayOf ? "done" : now0.getMonth() === 11 && d === dayOf ? "today" : ""; return `<i class="${cls}">${d}</i>`; }).join("");
+function tick() {
+  let ms = Math.max(0, XMAS - new Date());
+  const d = Math.floor(ms / 864e5); ms -= d * 864e5; const h = Math.floor(ms / 36e5); ms -= h * 36e5; const m = Math.floor(ms / 6e4); const s = Math.floor((ms - m * 6e4) / 1e3);
+  $("cDays").textContent = d; $("cHrs").textContent = h; $("cMin").textContent = m; $("cSec").textContent = s;
+}
+tick(); setInterval(tick, 1000);
+// snow
+const cv = $("snow"), cx = cv.getContext("2d"); let W, H, flakes = [];
+function size() { W = cv.width = innerWidth * devicePixelRatio; H = cv.height = innerHeight * devicePixelRatio; cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px";
+  const n = Math.round(Math.min(140, innerWidth / 9)); flakes = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, r: (Math.random() * 2.2 + .6) * devicePixelRatio, v: Math.random() * .6 + .25, w: Math.random() * 6.28 })); }
+size(); addEventListener("resize", size);
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+(function loop() { cx.clearRect(0, 0, W, H); cx.fillStyle = "rgba(244,236,220,.75)";
+  for (const f of flakes) { if (!still) { f.y += f.v * devicePixelRatio; f.w += .01; f.x += Math.sin(f.w) * .35 * devicePixelRatio; if (f.y > H) { f.y = -5; f.x = Math.random() * W; } }
+    cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 6.28); cx.fill(); }
+  if (!still) requestAnimationFrame(loop); })();
+</script>
+</body>
+</html>
