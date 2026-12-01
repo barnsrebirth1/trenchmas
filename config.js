@@ -1,5 +1,5 @@
 window.TM_CONFIG = {
   TICKER: "$TRENCHMAS",
   CA: "",
-  X_URL: "https://x.com/trenchmas",
+  X_URL: "https://x.com/trenchmascoin",
 };
